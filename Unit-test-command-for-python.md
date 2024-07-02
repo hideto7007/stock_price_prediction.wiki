@@ -10,4 +10,8 @@ coverage run --source=script -m unittest discover
 
 # output report
 - coverage report
+
+# output html
+- coverage html
+- open htmlcov/index.html
 ```
