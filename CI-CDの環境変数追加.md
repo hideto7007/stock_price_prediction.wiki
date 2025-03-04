@@ -1,2 +1,2 @@
 `Repository variables` に追加する
-- setting⇨
+- setting⇨Secrets and variables⇨Actions⇨
